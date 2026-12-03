@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dancehall Eras · treine o ouvido e o passo</title>
+  <meta name="description" content="Flash cards para reconhecer a era de uma música e de um passo de dancehall: Old School, Middle School ou New School.">
+  <meta name="theme-color" content="#0c0a09">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Dancehall Eras">
+  <meta property="og:description" content="Ouça o trecho, escolha a era e descubra que passo cabe na música.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0a09'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23ffb238' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%23ff5c9a' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%2356d9ff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="home" data-som="parado">
+  <a class="pular" href="#palco">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <button class="marca" id="btn-inicio" type="button" aria-label="Dancehall Eras, voltar ao início">
+      <span class="marca-cone" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="marca-nome">Dancehall<br>Eras</span>
+    </button>
+    <nav class="topo-nav" aria-label="Seções">
+      <button class="chip" id="btn-estudo" type="button">Como reconhecer</button>
+    </nav>
+  </header>
+
+  <main id="palco" class="palco" tabindex="-1">
+    <!-- Avisos ficam no fluxo da página, nunca flutuando: assim nada cobre o player. -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- ═════════ INÍCIO ═════════ -->
+    <section class="tela" id="tela-home" aria-labelledby="home-titulo">
+      <div class="hero">
+        <p class="sobre-titulo">Flash cards de dancehall</p>
+        <h1 id="home-titulo" tabindex="-1">Que era<br>é essa?</h1>
+        <p class="hero-texto">Ouça um trecho, escolha entre <b>Old</b>, <b>Middle</b> e <b>New School</b> e descubra que passo cabe na música.</p>
+      </div>
+
+      <div class="modos">
+        <button class="modo" id="btn-jogar-ouvido" type="button">
+          <span class="modo-ico" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/><circle cx="24" cy="24" r="4" fill="currentColor"/></svg>
+          </span>
+          <span class="modo-txt"><b>Ouvido</b><small>Música → era · 10 cartas</small></span>
+          <span class="modo-seta" aria-hidden="true">→</span>
+        </button>
+        <button class="modo" id="btn-jogar-passo" type="button">
+          <span class="modo-ico" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M10 34c6 0 8-6 13-6s6 6 15 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="16" r="4" fill="currentColor"/><path d="M16 20l6 6 8-10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="modo-txt"><b>Passo</b><small>Passo → era · 10 cartas</small></span>
+          <span class="modo-seta" aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <section class="bloco" aria-labelledby="conv-titulo">
+        <h2 id="conv-titulo" class="bloco-titulo">A régua das eras</h2>
+        <ol class="regua" id="regua"></ol>
+        <p class="aviso" id="aviso-convencao"></p>
+        <button class="link" id="btn-estudo-2" type="button">Como reconhecer cada era →</button>
+      </section>
+
+      <section class="bloco" id="bloco-progresso" aria-labelledby="prog-titulo" hidden>
+        <h2 id="prog-titulo" class="bloco-titulo">Seu progresso</h2>
+        <div id="progresso"></div>
+        <button class="link link-fraco" id="btn-zerar" type="button">Zerar progresso</button>
+      </section>
+    </section>
+
+    <!-- ═════════ JOGO ═════════ -->
+    <section class="tela" id="tela-jogo" aria-labelledby="jogo-titulo" hidden>
+      <div class="jogo-topo">
+        <div class="jogo-meta">
+          <h1 id="jogo-titulo" class="jogo-titulo" tabindex="-1">Carta 1 de 10</h1>
+          <p class="jogo-modo" id="jogo-modo">Ouvido</p>
+        </div>
+        <div class="placar" aria-label="Placar da rodada">
+          <span class="placar-item" id="placar-acertos" aria-label="Acertos: 0"><b>0</b><small>acertos</small></span>
+          <span class="placar-item" id="placar-seq" aria-label="Sequência: 0"><b>0</b><small>sequência</small></span>
+        </div>
+      </div>
+      <ol class="leds" id="leds" aria-label="Andamento da rodada"></ol>
+
+      <div class="carta-cena">
+        <div class="carta" id="carta">
+          <div class="face frente" id="face-frente">
+            <!-- modo ouvido -->
+            <div class="frente-ouvido" id="frente-ouvido">
+              <div class="disco" id="disco" aria-hidden="true">
+                <span class="disco-sulcos"></span>
+                <span class="disco-selo"></span>
+              </div>
+              <button class="tocar" id="btn-tocar" type="button" aria-label="Tocar o trecho">
+                <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>
+                <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.5" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2" fill="currentColor"/></svg>
+              </button>
+              <p class="frente-estado" id="som-estado" aria-live="polite">Aperte o play para ouvir</p>
+            </div>
+            <!-- modo passo -->
+            <div class="frente-passo" id="frente-passo" hidden>
+              <p class="sobre-titulo">De que era é esse passo?</p>
+              <p class="passo-nome" id="passo-nome">Bogle</p>
+              <p class="passo-oculto"><span>Criador</span><b aria-label="escondido até virar a carta">? ? ?</b></p>
+            </div>
+            <canvas class="ondas" id="ondas" aria-hidden="true"></canvas>
+          </div>
+          <div class="face verso" id="face-verso" aria-hidden="true">
+            <p class="carimbo" id="carimbo"><span class="carimbo-ico" aria-hidden="true"></span><span id="carimbo-txt">Acertou</span></p>
+            <p class="verso-era" id="verso-era"></p>
+            <p class="verso-titulo" id="verso-titulo"></p>
+            <p class="verso-artista" id="verso-artista"></p>
+            <dl class="verso-dados" id="verso-dados"></dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="controles" id="controles-som" role="group" aria-label="Controles do trecho">
+        <button class="btn-sec" id="btn-de-novo" type="button" aria-label="Pull up: tocar o trecho de novo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M4 4v6h6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Pull up! <small>de novo</small></span><kbd>R</kbd>
+        </button>
+        <button class="btn-sec" id="btn-mais" type="button" aria-label="Ouvir mais 10 segundos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>10 s <small>a mais</small></span><kbd>M</kbd>
+        </button>
+      </div>
+
+      <div class="respostas" id="respostas" role="group" aria-label="Escolha a era"></div>
+
+      <div class="revelacao" id="revelacao" hidden>
+        <div class="revelacao-bloco" id="rev-dica-bloco">
+          <h2 class="rev-titulo" id="rev-dica-titulo">Por que soa assim</h2>
+          <p class="rev-dica" id="rev-dica"></p>
+        </div>
+        <div class="revelacao-bloco" id="rev-passos-bloco">
+          <h2 class="rev-titulo" id="rev-passos-titulo">Passos que cabem nessa música</h2>
+          <ul class="rev-passos" id="rev-passos"></ul>
+        </div>
+        <button class="btn-pri" id="btn-proxima" type="button"><span id="btn-proxima-txt">Próxima carta</span><kbd>Enter</kbd></button>
+      </div>
+
+      <p class="sr-only" id="anuncio" role="status" aria-live="assertive"></p>
+    </section>
+
+    <!-- ═════════ RESUMO ═════════ -->
+    <section class="tela" id="tela-resumo" aria-labelledby="resumo-titulo" hidden>
+      <p class="sobre-titulo" id="resumo-modo">Fim da rodada</p>
+      <h1 id="resumo-titulo" class="resumo-nota" tabindex="-1"><span id="resumo-acertos">0</span><small>de <span id="resumo-total">10</span></small></h1>
+      <p class="resumo-frase" id="resumo-frase"></p>
+      <div class="resumo-eras" id="resumo-eras"></div>
+      <ol class="resumo-lista" id="resumo-lista"></ol>
+      <p class="aviso" id="resumo-leitner"></p>
+      <div class="resumo-acoes">
+        <button class="btn-pri" id="btn-compartilhar" type="button">Compartilhar resultado</button>
+        <button class="btn-sec btn-largo" id="btn-de-novo-rodada" type="button">Jogar de novo</button>
+        <button class="btn-sec btn-largo" id="btn-outro-modo" type="button">Trocar de modo</button>
+      </div>
+      <textarea class="resumo-texto" id="resumo-texto" readonly aria-label="Texto do resultado" hidden></textarea>
+    </section>
+
+    <!-- ═════════ ESTUDO ═════════ -->
+    <section class="tela" id="tela-estudo" aria-labelledby="estudo-titulo" hidden>
+      <p class="sobre-titulo">Modo estudo</p>
+      <h1 id="estudo-titulo" tabindex="-1">Como reconhecer cada era</h1>
+      <p class="hero-texto">Como soa e o que se dança, lado a lado. Toque num exemplo para ouvir na cabine.</p>
+      <div id="estudo-eras"></div>
+      <section class="bloco" aria-labelledby="front-titulo">
+        <h2 id="front-titulo" class="bloco-titulo">Casos de fronteira</h2>
+        <p class="aviso">Ficaram de fora do jogo de propósito, porque cada escola ensina de um jeito.</p>
+        <ul class="fronteira" id="fronteira"></ul>
+      </section>
+      <section class="bloco" aria-labelledby="fontes-titulo">
+        <h2 id="fontes-titulo" class="bloco-titulo">De onde vem a régua</h2>
+        <p class="aviso" id="aviso-convencao-2"></p>
+        <ul class="fontes" id="fontes"></ul>
+      </section>
+      <button class="btn-pri" id="btn-estudo-jogar" type="button">Jogar agora</button>
+    </section>
+
+    <!-- ═════════ CABINE (player oficial do YouTube, sempre sem nada por cima) ═════════ -->
+    <section class="cabine" id="cabine" aria-labelledby="cabine-titulo">
+      <div class="cabine-topo">
+        <h2 id="cabine-titulo" class="cabine-titulo">Cabine do selector</h2>
+        <span class="cabine-luz" id="cabine-luz" aria-hidden="true"></span>
+      </div>
+      <p class="cabine-texto" id="cabine-texto"></p>
+      <div class="cabine-moldura">
+        <div class="cabine-player"><div id="yt"></div></div>
+      </div>
+      <p class="cabine-rodape">O som vem do player oficial do YouTube.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Dancehall Eras · feito com carinho, sem fins comerciais. Vídeos tocam pelo player oficial do YouTube.</p>
+    <p class="atalhos">Atalhos: <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> escolhem a era · <kbd>Espaço</kbd> toca e pausa · <kbd>R</kbd> de novo · <kbd>M</kbd> mais 10 s · <kbd>Enter</kbd> próxima</p>
+  </footer>
+
+  <noscript><p class="noscript">Este jogo precisa de JavaScript ligado.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

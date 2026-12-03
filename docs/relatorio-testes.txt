@@ -1,0 +1,95 @@
+Teste de ponta a ponta (Playwright)
+Data: 2026-12-03T17:03:05.743Z
+Cenários: iphone, desktop
+
+═══ iphone ═══
+PASSOU  a página carrega e mostra o início
+PASSOU  a régua mostra as 3 eras com o aviso de convenção  (Isso é uma convenção de fãs, DJs e professores de dança, e a…)
+PASSOU  início: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  o player do YouTube fica pronto
+PASSOU  os 3 botões de era aparecem
+PASSOU  o trecho toca no player incorporado depois do clique em Jogar
+PASSOU  o trecho começa no segundo marcado  (inicio 30s, agora 30.0s)
+PASSOU  o botão do disco pausa
+PASSOU  o botão Pull up toca de novo do início
+PASSOU  o botão de mais 10 s estende o trecho  (55s → 65.0s)
+PASSOU  jogo, frente da carta: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  o player tem pelo menos 200x200  (310x211)
+PASSOU  nada cobre o player  (25 pontos conferidos, 0 cobertos)
+PASSOU  a rodada tem 10 cartas  (10)
+PASSOU  a rodada é equilibrada entre as eras  ({"new":3,"mid":3,"old":4})
+PASSOU  o localStorage grava a carta respondida  ({"caixa":1,"vistas":1,"acertos":0,"vence":2})
+PASSOU  a carta vira e revela a resposta
+PASSOU  a revelação mostra artista, música e ano  (✕ ERROU NEW SCHOOL de cerca de 2010 até hoje Champion Boy Alkaline VOCÊ MARCOU Old School )
+PASSOU  a revelação traz a dica e os passos que cabem na música
+PASSOU  os passos apontam para uma busca no YouTube  (https://www.youtube.com/results?search_query=Flairy%20dancehall%20step)
+PASSOU  jogo, carta revelada: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  erro 150 do player troca a carta e avisa  (Esse disco pulou: o dono não deixa tocar fora do YouTube. Troquei por outra carta.)
+PASSOU  os 3 botões de resposta funcionam  (old, mid, new)
+PASSOU  a rodada de 10 cartas fecha com o resumo e a nota certa  (7 de 10)
+PASSOU  o resumo lista as 10 cartas e o acerto por era
+PASSOU  o localStorage guarda placar, sequência e caixas de Leitner  (rodadas 1, cartas 10, melhor sequência 3)
+PASSOU  resumo: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  o botão de compartilhar responde (Web Share ou cópia)  (Resultado copiado. É só colar na conversa.)
+PASSOU  o resumo pode ser compartilhado (cópia do texto)  (Dancehall Eras · modo Ouvido | 7 de 10 · melhor sequência 3)
+PASSOU  as cartas erradas voltam na rodada seguinte (Leitner)  (3 errada(s))
+PASSOU  modo Passo mostra o nome do passo e esconde o criador  (DUTTY WINE)
+PASSOU  modo Passo, frente: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  modo Passo revela criador, período e música  (✓ ACERTOU MIDDLE SCHOOL de cerca de 2001 até cerca de 2009 Dutty Wine Autoria disputada: várias dançarinas rei)
+PASSOU  modo Passo, carta revelada: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  rodada do modo Passo fecha com baralho separado no localStorage
+PASSOU  modo estudo mostra como soa e o que se dança nas 3 eras
+PASSOU  cada era tem 2 ou 3 exemplos ouvíveis  (9)
+PASSOU  um exemplo do modo estudo toca na cabine  (Na agulha: Wayne Smith, "Under Mi Sleng Teng" (1985).)
+PASSOU  estudo: nada vaza da tela  (largura 390, rolagem 390)
+PASSOU  com prefers-reduced-motion a carta revela sem animação 3D  ({"verso":"visible","frente":"hidden","giro":"none"})
+PASSOU  botões com nome acessível e alvos de toque de 44 px ou mais  ({"semNome":0,"pequenos":[],"lang":"pt-BR"})
+PASSOU  nenhum erro da página no console
+        erros de console vindos do YouTube e afins (não contam): 6 · ex.: Access to fetch at 'https://www.google.com/pagead/1p-user-list/962985656/?backend=innertube&cname=56&cver=2_20261202&foc_id=y1ljgtV9biMMBSSi6eOTvw&label=followo
+
+═══ desktop ═══
+PASSOU  a página carrega e mostra o início
+PASSOU  a régua mostra as 3 eras com o aviso de convenção  (Isso é uma convenção de fãs, DJs e professores de dança, e a…)
+PASSOU  início: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  o player do YouTube fica pronto
+PASSOU  os 3 botões de era aparecem
+PASSOU  o trecho toca no player incorporado depois do clique em Jogar
+PASSOU  o trecho começa no segundo marcado  (inicio 35s, agora 35.0s)
+PASSOU  o botão do disco pausa
+PASSOU  o botão Pull up toca de novo do início
+PASSOU  o botão de mais 10 s estende o trecho  (60s → 70.0s)
+PASSOU  jogo, frente da carta: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  o player tem pelo menos 200x200  (500x320)
+PASSOU  nada cobre o player  (25 pontos conferidos, 0 cobertos)
+PASSOU  a rodada tem 10 cartas  (10)
+PASSOU  a rodada é equilibrada entre as eras  ({"mid":3,"old":4,"new":3})
+PASSOU  o localStorage grava a carta respondida  ({"caixa":1,"vistas":1,"acertos":0,"vence":2})
+PASSOU  a carta vira e revela a resposta
+PASSOU  a revelação mostra artista, música e ano  (✕ ERROU MIDDLE SCHOOL de cerca de 2001 até cerca de 2009 Dude Beenie Man VOCÊ MARCOU Old S)
+PASSOU  a revelação traz a dica e os passos que cabem na música
+PASSOU  os passos apontam para uma busca no YouTube  (https://www.youtube.com/results?search_query=Pon%20di%20River%20dancehall%20step)
+PASSOU  jogo, carta revelada: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  erro 150 do player troca a carta e avisa  (Esse disco pulou: o dono não deixa tocar fora do YouTube. Troquei por outra carta.)
+PASSOU  os 3 botões de resposta funcionam  (old, mid, new)
+PASSOU  a rodada de 10 cartas fecha com o resumo e a nota certa  (7 de 10)
+PASSOU  o resumo lista as 10 cartas e o acerto por era
+PASSOU  o localStorage guarda placar, sequência e caixas de Leitner  (rodadas 1, cartas 10, melhor sequência 4)
+PASSOU  resumo: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  o botão de compartilhar responde (Web Share ou cópia)  (Resultado copiado. É só colar na conversa.)
+PASSOU  o resumo pode ser compartilhado (cópia do texto)  (Dancehall Eras · modo Ouvido | 7 de 10 · melhor sequência 4)
+PASSOU  as cartas erradas voltam na rodada seguinte (Leitner)  (3 errada(s))
+PASSOU  modo Passo mostra o nome do passo e esconde o criador  (URKLE)
+PASSOU  modo Passo, frente: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  modo Passo revela criador, período e música  (✓ ACERTOU OLD SCHOOL fim dos anos 70 até cerca de 2000 Urkle Criador: Gerald "Bogle" Levy QUANDO meados dos an)
+PASSOU  modo Passo, carta revelada: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  rodada do modo Passo fecha com baralho separado no localStorage
+PASSOU  modo estudo mostra como soa e o que se dança nas 3 eras
+PASSOU  cada era tem 2 ou 3 exemplos ouvíveis  (9)
+PASSOU  um exemplo do modo estudo toca na cabine  (Na agulha: Wayne Smith, "Under Mi Sleng Teng" (1985).)
+PASSOU  estudo: nada vaza da tela  (largura 1280, rolagem 1280)
+PASSOU  com prefers-reduced-motion a carta revela sem animação 3D  ({"verso":"visible","frente":"hidden","giro":"none"})
+PASSOU  botões com nome acessível e alvos de toque de 44 px ou mais  ({"semNome":0,"pequenos":[],"lang":"pt-BR"})
+PASSOU  nenhum erro da página no console
+        erros de console vindos do YouTube e afins (não contam): 0
+
+Resultado: 84 passaram, 0 falharam

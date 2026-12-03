@@ -1,0 +1,52 @@
+Teste de reprodução no player incorporado (Chromium headless)
+Data: 2026-12-03T16:47:46.535Z
+
+OK   pBFPgVID0Go dur=235s "Wa-Do-Dem" | Eek-A-Mouse - Wa-Do-Dem
+OK   a9OopCd1gpE dur=189s "Sister Nancy - Bam Bam | Official Audio" | Sister Nancy - Bam Bam
+OK   X-tfYbRK2OA dur=387s "Zungguzungguguzungguzeng" | Yellowman - Zungguzungguguzungguzeng
+OK   sXOaRjtXRc8 dur=232s "Barrington Levy - Here I Come | 80's Reggae Dancehall Classic" | Barrington Levy - Here I Come
+OK   H_STPoI_eoM dur=251s "Under Me Sleng Teng" | Wayne Smith - Under Mi Sleng Teng
+OK   UpjLLw-cVzU dur=191s "Tenor Saw - Ring the Alarm" | Tenor Saw - Ring the Alarm
+OK   mP3zd09wIno dur=257s "Boops" | Super Cat - Boops
+OK   e8B7yYXqrjM dur=222s "Greetings" | Half Pint - Greetings
+OK   wH_0_pijbZY dur=236s "Shabba Ranks - Ting-A-ling" | Shabba Ranks - Ting-A-Ling
+OK   2uiL5ewGP1w dur=245s "Chaka Demus, Pliers - Murder She Wrote" | Chaka Demus & Pliers - Murder She Wrote
+OK   o23i58dcGQk dur=220s "Bogle" | Buju Banton - Bogle
+OK   ibLgw87WVgg dur=226s "World Dance" | Beenie Man - World Dance
+OK   j65rVC4oK2E dur=230s "Action (feat. Nadine Sutherland)" | Terror Fabulous & Nadine Sutherland - Action
+OK   orCDdj1ZkQ8 dur=212s "Sycamore Tree" | Lady Saw - Sycamore Tree
+OK   WI-xQ7IksUc dur=224s "Beenie Man - Who Am I (Sim Simma) | Official Music Video" | Beenie Man - Who Am I (Sim Simma)
+OK   tMPP1F45ptM dur=212s "Mr. Vegas - Heads High | Official Music Video" | Mr. Vegas - Heads High
+OK   HyFaOsvJAx8 dur=200s "Pon De River, Pon De Bank" | Elephant Man - Pon de River, Pon de Bank
+OK   HXceurkQcCs dur=212s "Get Busy" | Sean Paul - Get Busy
+OK   Yq4VyjTQwdI dur=211s "Signal De Plane" | Elephant Man - Signal de Plane
+OK   6WX4Ugjh7dE dur=255s "Dude" | Beenie Man - Dude
+OK   D_rkOdie5KY dur=215s "Beenie Man - King Of The Dancehall" | Beenie Man - King of the Dancehall
+OK   dW2MmuA1nI4 dur=217s "Sean Paul - Temperature (Official Video)" | Sean Paul - Temperature
+OK   r038-tDd8eI dur=325s "Elephant Man - Willie Bounce | Official Music Video" | Elephant Man - Willie Bounce
+OK   sqocxvuYsjI dur=214s "Voicemail - Wacky Dip (The Challenge) ft. Ding Dong" | Voicemail - Wacky Dip
+OK   Zv41X4QlU50 dur=196s "Bad Man Forward" | Ding Dong - Bad Man Forward (Bad Man Pull Up)
+OK   cg0qluaxpOo dur=220s "Tony Matterhorn - Dutty Wine | Official Music Video" | Tony Matterhorn - Dutty Wine
+OK   ZV_VhN5g9hk dur=169s "Weh Dem A Do" | Mavado - Weh Dem a Do
+OK   nnBV4_ThOFo dur=221s "Mr. Vegas - Hot Wuk | Official Music Video" | Mr. Vegas - Hot Wuk
+OK   dFj5MAu2ocg dur=176s "Tek Weh Yuhself" | Mr. Vegas - Tek Weh Yuhself
+OK   MWkdLxD-i7I dur=165s "Elephant Man - Nuh Linga | Official Music Video" | Elephant Man - Nuh Linga
+OK   BhbYDKzovWo dur=220s "Elephant Man - Gully Creepa (Official Video)" | Elephant Man - Gully Creepa
+OK   OeowI8_J7ck dur=195s "Spice - So Mi Like It" | Spice - So Mi Like It
+OK   vuKGQ0Xdmm4 dur=257s "Everything Nice" | Popcaan - Everything Nice
+OK   xPeIm20TYjI dur=211s "Charly Black - Gyal You A Party Animal" | Charly Black - Gyal You a Party Animal
+OK   tdyKjebTj7s dur=186s "Alkaline - Champion Boy" | Alkaline - Champion Boy
+OK   Ss1pb3MlWm4 dur=205s "Fever" | Vybz Kartel - Fever
+OK   kTVJMiqtx6U dur=195s "Bruk Off Yuh Back" | Konshens - Bruk Off Yuh Back
+OK   IGdtxQM8TuI dur=165s "Chi Ching Ching - Roast or Fry (Breadfruit)" | Chi Ching Ching - Roast or Fry (Breadfruit)
+OK   hX60QPrpZ14 dur=168s "Ding Dong - Fling Yuh Shoulda" | Ding Dong - Fling Yuh Shoulda
+OK   VwqKYECaV20 dur=223s "Aidonia - Yeah Yeah (Official Audio) (Explicit)" | Aidonia - Yeah Yeah
+OK   BUCTrcSGvsU dur=215s "DING DONG - LEBEH LEBEH (Official Video)" | Ding Dong - Lebeh Lebeh
+OK   7CJ1LGcsdYs dur=225s "Popcaan - Family (Official Video)" | Popcaan - Family
+OK   cg3myULHqiE dur=175s "Shenseea - Blessed (feat. Tyga) (Official Music Video)" | Shenseea - Blessed
+OK   rMWdX1_cEXg dur=163s "Skillibeng - Crocodile Teeth (Official Music Video)" | Skillibeng - Crocodile Teeth
+OK   bNjQUtXiX8o dur=205s "Masicka - Update (Official Video)" | Masicka - Update
+OK   0YmXuop8yAk dur=182s "Valiant - Dunce Cheque | Official Music Video" | Valiant - Dunce Cheque
+OK   oe5029rb8vo dur=163s "Teejay - Drift (Official Visualizer)" | Teejay - Drift
+
+Total: 47, falhas: 0

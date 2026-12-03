@@ -1,0 +1,101 @@
+Relatório do oEmbed do YouTube
+Data: 2026-12-03T17:00:21.085Z
+Consulta: https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<ID>&format=json
+200 = vídeo no ar e incorporável; 401 ou 403 = incorporação desligada; 404 = vídeo não existe.
+
+OK                     200  pBFPgVID0Go  old 1981  Eek-A-Mouse - Wa-Do-Dem
+                                        título: Wa-Do-Dem | canal: Eek-A-Mouse - Topic
+OK                     200  a9OopCd1gpE  old 1982  Sister Nancy - Bam Bam
+                                        título: Sister Nancy - Bam Bam | Official Audio | canal: VP Records
+OK                     200  X-tfYbRK2OA  old 1983  Yellowman - Zungguzungguguzungguzeng
+                                        título: Zungguzungguguzungguzeng | canal: Yellowman - Topic
+OK                     200  sXOaRjtXRc8  old 1985  Barrington Levy - Here I Come
+                                        título: Barrington Levy - Here I Come | 80's Reggae Dancehall Classic | canal: Jet Star Music
+OK                     200  H_STPoI_eoM  old 1985  Wayne Smith - Under Mi Sleng Teng
+                                        título: Under Me Sleng Teng | canal: Wayne Smith - Topic
+OK                     200  UpjLLw-cVzU  old 1985  Tenor Saw - Ring the Alarm
+                                        título: Tenor Saw - Ring the Alarm | canal: VP Records
+OK                     200  mP3zd09wIno  old 1985  Super Cat - Boops
+                                        título: Boops | canal: Supercat - Topic
+OK                     200  e8B7yYXqrjM  old 1986  Half Pint - Greetings
+                                        título: Greetings | canal: Half Pint - Topic
+OK                     200  wH_0_pijbZY  old 1992  Shabba Ranks - Ting-A-Ling
+                                        título: Shabba Ranks - Ting-A-ling | canal: ShabbaRanksVEVO
+OK                     200  2uiL5ewGP1w  old 1992  Chaka Demus & Pliers - Murder She Wrote
+                                        título: Chaka Demus, Pliers - Murder She Wrote | canal: Chaka Demus
+OK                     200  o23i58dcGQk  old 1992  Buju Banton - Bogle
+                                        título: Bogle | canal: Buju Banton - Topic
+OK                     200  ibLgw87WVgg  old 1994  Beenie Man - World Dance
+                                        título: World Dance | canal: Beenie Man - Topic
+OK                     200  j65rVC4oK2E  old 1994  Terror Fabulous & Nadine Sutherland - Action
+                                        título: Action (feat. Nadine Sutherland) | canal: Terror Fabulous - Topic
+OK                     200  orCDdj1ZkQ8  old 1996  Lady Saw - Sycamore Tree
+                                        título: Sycamore Tree | canal: Lady Saw - Topic
+OK                     200  WI-xQ7IksUc  old 1997  Beenie Man - Who Am I (Sim Simma)
+                                        título: Beenie Man - Who Am I (Sim Simma) | Official Music Video | canal: VP Records
+OK                     200  tMPP1F45ptM  old 1998  Mr. Vegas - Heads High
+                                        título: Mr. Vegas - Heads High | Official Music Video | canal: VP Records
+OK                     200  HyFaOsvJAx8  mid 2003  Elephant Man - Pon de River, Pon de Bank
+                                        título: Pon De River, Pon De Bank | canal: Elephant Man - Topic
+OK                     200  HXceurkQcCs  mid 2003  Sean Paul - Get Busy
+                                        título: Get Busy | canal: Sean Paul - Topic
+OK                     200  Yq4VyjTQwdI  mid 2003  Elephant Man - Signal de Plane
+                                        título: Signal De Plane | canal: Elephant Man - Topic
+OK                     200  6WX4Ugjh7dE  mid 2003  Beenie Man - Dude
+                                        título: Dude | canal: Beenie Man - Topic
+OK                     200  D_rkOdie5KY  mid 2004  Beenie Man - King of the Dancehall
+                                        título: Beenie Man - King Of The Dancehall | canal: BeenieManVEVO
+OK                     200  dW2MmuA1nI4  mid 2005  Sean Paul - Temperature
+                                        título: Sean Paul - Temperature (Official Video) | canal: VP Records
+OK                     200  r038-tDd8eI  mid 2005  Elephant Man - Willie Bounce
+                                        título: Elephant Man - Willie Bounce | Official Music Video | canal: VP Records
+OK                     200  sqocxvuYsjI  mid 2005  Voicemail - Wacky Dip
+                                        título: Voicemail - Wacky Dip (The Challenge) ft. Ding Dong | canal: VoicemailVEVO
+OK                     200  Zv41X4QlU50  mid 2006  Ding Dong - Bad Man Forward (Bad Man Pull Up)
+                                        título: Bad Man Forward | canal: Ding Dong - Topic
+OK                     200  cg0qluaxpOo  mid 2006  Tony Matterhorn - Dutty Wine
+                                        título: Tony Matterhorn - Dutty Wine | Official Music Video | canal: VP Records
+OK                     200  ZV_VhN5g9hk  mid 2006  Mavado - Weh Dem a Do
+                                        título: Weh Dem A Do | canal: Mavado - Topic
+OK                     200  nnBV4_ThOFo  mid 2006  Mr. Vegas - Hot Wuk
+                                        título: Mr. Vegas - Hot Wuk | Official Music Video | canal: VP Records
+OK                     200  dFj5MAu2ocg  mid 2007  Mr. Vegas - Tek Weh Yuhself
+                                        título: Tek Weh Yuhself | canal: Mr. Vegas - Topic
+OK                     200  MWkdLxD-i7I  mid 2008  Elephant Man - Nuh Linga
+                                        título: Elephant Man - Nuh Linga | Official Music Video | canal: VP Records
+OK                     200  BhbYDKzovWo  mid 2008  Elephant Man - Gully Creepa
+                                        título: Elephant Man - Gully Creepa (Official Video) | canal: Elephant Man
+OK                     200  OeowI8_J7ck  new 2013  Spice - So Mi Like It
+                                        título: Spice - So Mi Like It | canal: SpiceOfficialVEVO
+OK                     200  vuKGQ0Xdmm4  new 2014  Popcaan - Everything Nice
+                                        título: Everything Nice | canal: Popcaan - Topic
+OK                     200  xPeIm20TYjI  new 2014  Charly Black - Gyal You a Party Animal
+                                        título: Charly Black - Gyal You A Party Animal | canal: CharlyBlackVEVO
+OK                     200  tdyKjebTj7s  new 2015  Alkaline - Champion Boy
+                                        título: Alkaline - Champion Boy | canal: AlkalineVEVO
+OK                     200  Ss1pb3MlWm4  new 2016  Vybz Kartel - Fever
+                                        título: Fever | canal: Vybz Kartel - Topic
+OK                     200  kTVJMiqtx6U  new 2016  Konshens - Bruk Off Yuh Back
+                                        título: Bruk Off Yuh Back | canal: Konshens - Topic
+OK                     200  IGdtxQM8TuI  new 2016  Chi Ching Ching - Roast or Fry (Breadfruit)
+                                        título: Chi Ching Ching - Roast or Fry (Breadfruit) | canal: CHICHINGCHINGVEVO
+OK                     200  hX60QPrpZ14  new 2017  Ding Dong - Fling Yuh Shoulda
+                                        título: Ding Dong - Fling Yuh Shoulda | canal: DingDongVEVO
+OK                     200  VwqKYECaV20  new 2017  Aidonia - Yeah Yeah
+                                        título: Aidonia - Yeah Yeah (Official Audio) (Explicit) | canal: AidoniaVEVO
+OK                     200  BUCTrcSGvsU  new 2017  Ding Dong - Lebeh Lebeh
+                                        título: DING DONG - LEBEH LEBEH (Official Video) | canal: DingDongVEVO
+OK                     200  7CJ1LGcsdYs  new 2017  Popcaan - Family
+                                        título: Popcaan - Family (Official Video) | canal: PopcaanVEVO
+OK                     200  cg3myULHqiE  new 2019  Shenseea - Blessed
+                                        título: Shenseea - Blessed (feat. Tyga) (Official Music Video) | canal: SHENSEEAVEVO
+OK                     200  rMWdX1_cEXg  new 2020  Skillibeng - Crocodile Teeth
+                                        título: Skillibeng - Crocodile Teeth (Official Music Video) | canal: SkillibengVEVO
+OK                     200  bNjQUtXiX8o  new 2021  Masicka - Update
+                                        título: Masicka - Update (Official Video) | canal: MasickagenahsydeVEVO
+OK                     200  0YmXuop8yAk  new 2022  Valiant - Dunce Cheque
+                                        título: Valiant - Dunce Cheque | Official Music Video | canal: ValiantMusicVEVO
+OK                     200  oe5029rb8vo  new 2023  Teejay - Drift
+                                        título: Teejay - Drift (Official Visualizer) | canal: Teejay
+
+Total: 47, com problema: 0
